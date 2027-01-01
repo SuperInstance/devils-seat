@@ -1,0 +1,20 @@
+[package]
+name = "devils-seat"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT"
+description = "Zero-dep contest ledger: no claim ships without its strongest sealed attack; hash-chained counter-records (attack, excluded_evidence, resolution, dissent) with fail-closed resolve laws"
+repository = "https://github.com/SuperInstance/devils-seat"
+documentation = "https://docs.rs/devils-seat"
+readme = "README.md"
+keywords = ["adversarial", "evidence", "integrity", "audit", "chain"]
+categories = ["command-line-utilities", "development-tools"]
+include = ["/src", "/README.md", "/LICENSE", "/CHANGELOG.md"]
+
+[[bin]]
+name = "devils-seat"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
